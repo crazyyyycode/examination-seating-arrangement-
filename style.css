@@ -1,0 +1,224 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f4f8;
+    color: #222;
+}
+
+header {
+    background: #173b68;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    margin: 0 0 8px;
+    font-size: 32px;
+}
+
+header p {
+    margin: 0;
+}
+
+main {
+    width: 92%;
+    max-width: 1100px;
+    margin: 25px auto;
+}
+
+.panel {
+    background: white;
+    padding: 22px;
+    margin-bottom: 22px;
+    border-radius: 10px;
+    box-shadow: 0 2px 9px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #173b68;
+    margin-top: 0;
+}
+
+input, select {
+    padding: 10px;
+    margin: 6px 5px 6px 0;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    max-width: 100%;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 6px 5px 6px 0;
+    background: #1765a8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #104775;
+}
+
+button.secondary {
+    background: #666;
+}
+
+.dimensions {
+    margin: 12px 0;
+}
+
+.legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+}
+
+.dot {
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 4px;
+}
+
+.available-dot {
+    background: #249b55;
+}
+
+.broken-dot {
+    background: #d93636;
+}
+
+.accessible-dot {
+    background: #2676c9;
+}
+
+.occupied-dot {
+    background: #777;
+}
+
+#classroomLayout {
+    margin-top: 20px;
+    overflow-x: auto;
+}
+
+.seat-row {
+    display: flex;
+    gap: 9px;
+    margin-bottom: 9px;
+}
+
+.seat {
+    width: 75px;
+    min-width: 75px;
+    height: 62px;
+    padding: 5px;
+    border-radius: 6px;
+    color: white;
+    font-size: 12px;
+}
+
+.seat.available {
+    background: #249b55;
+}
+
+.seat.broken {
+    background: #d93636;
+}
+
+.seat.accessible {
+    background: #2676c9;
+}
+
+.seat.occupied {
+    background: #777;
+    cursor: default;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background: #e8eef5;
+}
+
+#allocationMessage,
+#searchResult,
+#swapMessage {
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+footer {
+    text-align: center;
+    padding: 18px;
+    color: #666;
+}
+
+@media (max-width: 600px) {
+    main {
+        width: 95%;
+    }
+
+    .panel {
+        padding: 15px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 7px;
+    }
+}
+
+@media print {
+    header, footer, button, input, select {
+        display: none !important;
+    }
+
+    body {
+        background: white;
+    }
+
+    main {
+        width: 100%;
+        margin: 0;
+    }
+
+    .panel {
+        display: block !important;
+        box-shadow: none;
+        page-break-inside: avoid;
+    }
+
+    #studentTable,
+    #classroomLayout,
+    #seatingResult,
+    #penaltyTable {
+        display: none;
+    }
+
+    #seatingResult {
+        display: block;
+    }
+}
